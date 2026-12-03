@@ -6,3 +6,5 @@ It's Light and very Basic Music Player Made With only Python !
 # Compiling From Source
 just install Libs that needed from Requirment.txt
 and then run Compailer.py and wait !
+
+I Will Update it With New Feature and Fix Some Bugs !
